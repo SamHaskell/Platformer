@@ -4,9 +4,7 @@
 
 > This was a work-in-progress 2D Platformer, built using SFML & DearImGui in C++.
 
-This was really just an exploration into giving SFML a try to do something simple from-scratch
-
-I've had a great time putting this together over the past couple of weeks, and I'm really looking forward to taking this project wherever it might go. For now I'm focused on getting something playable together, a main menu and some demo levels, before deciding on any further direction to head in.
+This was really just an exploration into giving SFML a try to do something simple from-scratch. I've enjoyed putting this together over the past couple of weeks, collision resolution is a satisfying bit of maths & SFML is very convenient for getting things up and running.
 
 ![A screenshot of the game, with debug overlay shown](./res/game.png)
 
