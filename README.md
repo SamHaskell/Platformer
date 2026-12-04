@@ -2,14 +2,11 @@
 
 # Untitled Platformer
 
-> This is a work-in-progress 2D Platformer, built using SFML & DearImGui in C++.
+> This was a work-in-progress 2D Platformer, built using SFML & DearImGui in C++.
 
-I've decided to put the past year of learning experience to good use and finally build something resembling a game!
-The main aim of this project is to build out a small game experience and all the associated engine capabilities and tooling that are required on the way. I think when I got started trying to learn engine programming, I fell into the trap of thinking that the general purpose game-engines of the world were the rule as opposed to the exception, but more recently it's become clear to me that thats simply not the case.
+This was really just an exploration into giving SFML a try to do something simple from-scratch
 
 I've had a great time putting this together over the past couple of weeks, and I'm really looking forward to taking this project wherever it might go. For now I'm focused on getting something playable together, a main menu and some demo levels, before deciding on any further direction to head in.
-
-I plan to write a few things about the development of this project and my design choices [here](https://samhaskell.dev/) if you're interested.
 
 ![A screenshot of the game, with debug overlay shown](./res/game.png)
 
@@ -33,12 +30,6 @@ You can check out a demo showcasing the current status of the project by clickin
 * Tooling
   * Debug overlay for easy debugging of game during runtime
   * Early exploration for a level editor, potentially bundled in with main game executable
- 
-## Planned Features
-
-* Scripting integration (Lua or Native C++)
-* Level Editor available as an in-engine scene, so it can be bundled with the app for player content authoring
-* Action-Key rebinding and storage of player preferences
 
 ## Installation
 
